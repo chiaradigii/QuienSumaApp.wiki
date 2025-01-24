@@ -32,37 +32,37 @@
 
 ## Clone the Repository:
 
-git clone https://github.com/chiaradigii/QuienSumaApp.git
-cd QuienSumaApp
+`git clone https://github.com/chiaradigii/QuienSumaApp.git`
+`cd QuienSumaApp`
 
 ## Set Up a Virtual Environment (optional):
 
-python -m venv env
-source env/bin/activate  # For Linux/Mac
-env\Scripts\activate     # For Windows
+`python -m venv env`
+`source env/bin/activate ` # For Linux/Mac
+`env\Scripts\activate `    # For Windows
 
 ## Install Dependencies:
 pip install -r requirements.txt
 Configure the Database: Update the DATABASES setting in settings.py with your PostgreSQL credentials:
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'your_database_name',
-        'USER': 'your_username',
-        'PASSWORD': 'your_password',
-        'HOST': 'localhost',
-        'PORT': '5432',
-    }
-}
+`DATABASES = {`
+    `'default': {`
+        `'ENGINE': 'django.db.backends.postgresql',`
+        `'NAME': 'your_database_name',`
+        `'USER': 'your_username',`
+        `'PASSWORD': 'your_password',`
+        `'HOST': 'localhost',`
+        `'PORT': '5432',`
+    `}`
+`}`
 
 ## Then migrate:
-python manage.py migrate
+`python manage.py migrate`
 
 ## Run Redis:
-redis-server
+`redis-server`
 
 ## Start the Application:
-daphne -p 8000 web_project.asgi:application
+`daphne -p 8000 web_project.asgi:application`
 
 Access the App: Open http://127.0.0.1:8000/ in your browser.
 
